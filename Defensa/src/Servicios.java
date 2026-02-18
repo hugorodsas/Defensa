@@ -40,7 +40,10 @@ public class Servicios {
         for(Producto p : productos){
             if(p.getNombre().equals(producto)){
                 productos.remove(p);
+                System.out.println("Producto eliminado");
+                return;
             }
         }
     }
 }
+
